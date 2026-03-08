@@ -1,8 +1,6 @@
 # LinkedIn Content Creator
 ### Multi-Agent Pipeline · LangGraph + Gemini
 
----
-
 ## Project Structure
 
 ```
@@ -47,7 +45,7 @@ START
   └── REWRITE  (up to 3x)     →  back to [Writer]
 ```
 
----
+
 
 ## Setup
 
@@ -76,7 +74,7 @@ Get your keys at:
 python main.py
 ```
 
----
+
 
 ## How It Works
 
@@ -85,7 +83,6 @@ python main.py
 3. The final approved post is printed to the console
 4. All agent activity is logged to `logs/pipeline.log`
 
----
 
 ## Customizing the Brand Voice
 
